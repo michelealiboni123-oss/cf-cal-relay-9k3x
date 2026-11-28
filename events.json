@@ -8,13 +8,6 @@
       "endDate": "2026-11-28"
     },
     {
-      "summary": "Thanksgiving dinner at Sevaux",
-      "location": null,
-      "allDay": false,
-      "start": "2026-11-28T18:30:00.000Z",
-      "end": "2026-11-28T21:30:00.000Z"
-    },
-    {
       "summary": "United Airlines Flight UA 928 LHR to ORD at 13:35 PM - 16:55 PM (local time)",
       "location": " Departing London",
       "allDay": false,
@@ -113,5 +106,5 @@
       "end": "2026-12-04T21:00:00.000Z"
     }
   ],
-  "updatedAt": "2026-11-28T20:58:09.336Z"
+  "updatedAt": "2026-11-28T21:42:46.929Z"
 }
