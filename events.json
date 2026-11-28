@@ -97,7 +97,14 @@
       "allDay": false,
       "start": "2026-12-03T23:00:00.000Z",
       "end": "2026-12-03T23:59:00.000Z"
+    },
+    {
+      "summary": "BFT final exam",
+      "location": "Stuart 104",
+      "allDay": false,
+      "start": "2026-12-04T18:00:00.000Z",
+      "end": "2026-12-04T21:00:00.000Z"
     }
   ],
-  "updatedAt": "2026-11-28T17:17:46.582Z"
+  "updatedAt": "2026-11-28T18:12:13.047Z"
 }
