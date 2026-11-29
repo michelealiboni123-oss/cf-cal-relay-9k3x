@@ -118,7 +118,14 @@
       "allDay": false,
       "start": "2026-12-05T16:00:00.000Z",
       "end": "2026-12-05T17:00:00.000Z"
+    },
+    {
+      "summary": "Annual Christmas Party",
+      "location": "68 Clarendon Rd\nLondon",
+      "allDay": false,
+      "start": "2026-12-05T19:30:00.000Z",
+      "end": "2026-12-05T21:30:00.000Z"
     }
   ],
-  "updatedAt": "2026-11-29T19:11:34.788Z"
+  "updatedAt": "2026-11-29T20:06:28.889Z"
 }
