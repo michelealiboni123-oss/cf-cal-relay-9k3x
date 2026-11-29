@@ -1,13 +1,6 @@
 {
   "events": [
     {
-      "summary": "Exeat Save and Filo",
-      "location": null,
-      "allDay": true,
-      "startDate": "2026-11-28",
-      "endDate": "2026-11-28"
-    },
-    {
       "summary": "United Airlines Flight UA 928 LHR to ORD at 13:35 PM - 16:55 PM (local time)",
       "location": " Departing London",
       "allDay": false,
@@ -104,7 +97,14 @@
       "allDay": false,
       "start": "2026-12-04T20:00:00.000Z",
       "end": "2026-12-04T21:00:00.000Z"
+    },
+    {
+      "summary": "College Reading Period",
+      "location": null,
+      "allDay": true,
+      "startDate": "2026-12-05",
+      "endDate": "2026-12-07"
     }
   ],
-  "updatedAt": "2026-11-28T23:59:16.104Z"
+  "updatedAt": "2026-11-29T01:03:30.445Z"
 }
