@@ -1,13 +1,6 @@
 {
   "events": [
     {
-      "summary": "United Airlines Flight UA 928 LHR to ORD at 13:35 PM - 16:55 PM (local time)",
-      "location": " Departing London",
-      "allDay": false,
-      "start": "2026-11-29T13:35:00.000Z",
-      "end": "2026-11-29T22:55:00.000Z"
-    },
-    {
       "summary": "Course Withdrawal Deadline",
       "location": null,
       "allDay": true,
@@ -127,5 +120,5 @@
       "end": "2026-12-05T21:30:00.000Z"
     }
   ],
-  "updatedAt": "2026-11-29T22:39:56.097Z"
+  "updatedAt": "2026-11-29T23:27:58.259Z"
 }
