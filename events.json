@@ -104,7 +104,14 @@
       "allDay": true,
       "startDate": "2026-12-05",
       "endDate": "2026-12-07"
+    },
+    {
+      "summary": "BFT final presentations",
+      "location": null,
+      "allDay": false,
+      "start": "2026-12-05T13:00:00.000Z",
+      "end": "2026-12-05T16:00:00.000Z"
     }
   ],
-  "updatedAt": "2026-11-29T12:40:39.387Z"
+  "updatedAt": "2026-11-29T13:51:11.265Z"
 }
