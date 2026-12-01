@@ -1,13 +1,6 @@
 {
   "events": [
     {
-      "summary": "Course Withdrawal Deadline",
-      "location": null,
-      "allDay": true,
-      "startDate": "2026-11-30",
-      "endDate": "2026-11-30"
-    },
-    {
       "summary": "Calculus I: Lecture",
       "location": "Ryerson Phys Lab 176 - 176",
       "allDay": false,
@@ -120,5 +113,5 @@
       "end": "2026-12-05T21:30:00.000Z"
     }
   ],
-  "updatedAt": "2026-11-30T23:38:49.358Z"
+  "updatedAt": "2026-12-01T00:40:40.871Z"
 }
