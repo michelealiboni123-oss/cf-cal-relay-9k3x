@@ -1,13 +1,6 @@
 {
   "events": [
     {
-      "summary": "Community Standards",
-      "location": null,
-      "allDay": false,
-      "start": "2026-12-02T17:00:00.000Z",
-      "end": "2026-12-02T17:30:00.000Z"
-    },
-    {
       "summary": "Calculus I: Lecture",
       "location": "Ryerson Phys Lab 176 - 176",
       "allDay": false,
@@ -111,7 +104,14 @@
       "allDay": false,
       "start": "2026-12-08T14:00:00.000Z",
       "end": "2026-12-08T15:20:00.000Z"
+    },
+    {
+      "summary": "Introduction to World Music: Lecture",
+      "location": "Goodspeed Hall 402 - 402",
+      "allDay": false,
+      "start": "2026-12-08T17:00:00.000Z",
+      "end": "2026-12-08T18:20:00.000Z"
     }
   ],
-  "updatedAt": "2026-12-02T16:10:27.911Z"
+  "updatedAt": "2026-12-02T18:02:41.441Z"
 }
