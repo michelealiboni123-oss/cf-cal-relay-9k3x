@@ -97,7 +97,14 @@
       "allDay": false,
       "start": "2026-12-07T18:45:00.000Z",
       "end": "2026-12-07T19:45:00.000Z"
+    },
+    {
+      "summary": "College Final Exams",
+      "location": null,
+      "allDay": true,
+      "startDate": "2026-12-08",
+      "endDate": "2026-12-11"
     }
   ],
-  "updatedAt": "2026-12-01T22:19:10.540Z"
+  "updatedAt": "2026-12-02T00:06:07.095Z"
 }
