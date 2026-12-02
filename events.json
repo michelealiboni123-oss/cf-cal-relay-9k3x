@@ -97,7 +97,14 @@
       "allDay": true,
       "startDate": "2026-12-08",
       "endDate": "2026-12-11"
+    },
+    {
+      "summary": "Calculus I: Lecture",
+      "location": "Ryerson Phys Lab 176 - 176",
+      "allDay": false,
+      "start": "2026-12-08T09:30:00.000Z",
+      "end": "2026-12-08T10:50:00.000Z"
     }
   ],
-  "updatedAt": "2026-12-02T09:28:03.650Z"
+  "updatedAt": "2026-12-02T11:47:51.778Z"
 }
