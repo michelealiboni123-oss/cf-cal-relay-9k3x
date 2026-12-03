@@ -1,13 +1,6 @@
 {
   "events": [
     {
-      "summary": "Meeting with Hitahim",
-      "location": null,
-      "allDay": false,
-      "start": "2026-12-03T00:30:00.000Z",
-      "end": "2026-12-03T01:00:00.000Z"
-    },
-    {
       "summary": "Calculus I: Lecture",
       "location": "Ryerson Phys Lab 176 - 176",
       "allDay": false,
@@ -120,5 +113,5 @@
       "end": "2026-12-08T18:20:00.000Z"
     }
   ],
-  "updatedAt": "2026-12-03T00:05:56.600Z"
+  "updatedAt": "2026-12-03T02:35:25.335Z"
 }
