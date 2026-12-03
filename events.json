@@ -1,13 +1,6 @@
 {
   "events": [
     {
-      "summary": "Calculus I: Lecture",
-      "location": "Ryerson Phys Lab 176 - 176",
-      "allDay": false,
-      "start": "2026-12-03T09:30:00.000Z",
-      "end": "2026-12-03T10:50:00.000Z"
-    },
-    {
       "summary": "Media Aesthetics: Image, Text, Sound I: Seminar",
       "location": "Campus North Res Commons 158 - 158",
       "allDay": false,
@@ -113,5 +106,5 @@
       "end": "2026-12-08T18:20:00.000Z"
     }
   ],
-  "updatedAt": "2026-12-03T10:10:25.975Z"
+  "updatedAt": "2026-12-03T12:32:18.553Z"
 }
