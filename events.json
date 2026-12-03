@@ -1,20 +1,6 @@
 {
   "events": [
     {
-      "summary": "Introduction to World Music: Lecture",
-      "location": "Goodspeed Hall 402 - 402",
-      "allDay": false,
-      "start": "2026-12-03T17:00:00.000Z",
-      "end": "2026-12-03T18:20:00.000Z"
-    },
-    {
-      "summary": "SimonEllisMaths <> Michele Aliboni",
-      "location": null,
-      "allDay": false,
-      "start": "2026-12-03T19:00:00.000Z",
-      "end": "2026-12-03T20:00:00.000Z"
-    },
-    {
       "summary": "SimonEllisMaths <> Michele Aliboni",
       "location": null,
       "allDay": false,
@@ -99,5 +85,5 @@
       "end": "2026-12-08T18:20:00.000Z"
     }
   ],
-  "updatedAt": "2026-12-03T17:13:00.071Z"
+  "updatedAt": "2026-12-03T19:12:41.471Z"
 }
