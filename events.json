@@ -1,13 +1,6 @@
 {
   "events": [
     {
-      "summary": "SimonEllisMaths <> Michele Aliboni",
-      "location": null,
-      "allDay": false,
-      "start": "2026-12-03T20:30:00.000Z",
-      "end": "2026-12-03T21:30:00.000Z"
-    },
-    {
       "summary": "BFT full report due",
       "location": null,
       "allDay": false,
@@ -15,11 +8,18 @@
       "end": "2026-12-03T23:59:00.000Z"
     },
     {
+      "summary": "launch party",
+      "location": null,
+      "allDay": false,
+      "start": "2026-12-04T22:00:00.000Z",
+      "end": "2026-12-04T23:00:00.000Z"
+    },
+    {
       "summary": "BFT final exam",
       "location": "Stuart 104",
       "allDay": false,
-      "start": "2026-12-04T18:00:00.000Z",
-      "end": "2026-12-04T21:00:00.000Z"
+      "start": "2026-12-05T00:00:00.000Z",
+      "end": "2026-12-05T03:00:00.000Z"
     },
     {
       "summary": "College Reading Period",
@@ -27,13 +27,6 @@
       "allDay": true,
       "startDate": "2026-12-05",
       "endDate": "2026-12-07"
-    },
-    {
-      "summary": "BFT final presentations",
-      "location": null,
-      "allDay": false,
-      "start": "2026-12-05T13:00:00.000Z",
-      "end": "2026-12-05T16:00:00.000Z"
     },
     {
       "summary": "Saturday 10-11 Group (Jacob, Oliver, Ben)",
@@ -48,6 +41,13 @@
       "allDay": false,
       "start": "2026-12-05T19:30:00.000Z",
       "end": "2026-12-05T21:30:00.000Z"
+    },
+    {
+      "summary": "BFT final presentations",
+      "location": null,
+      "allDay": false,
+      "start": "2026-12-05T22:00:00.000Z",
+      "end": "2026-12-06T01:00:00.000Z"
     },
     {
       "summary": "SimonEllisMaths <> Michele Aliboni",
@@ -85,5 +85,5 @@
       "end": "2026-12-08T18:20:00.000Z"
     }
   ],
-  "updatedAt": "2026-12-03T19:12:41.471Z"
+  "updatedAt": "2026-12-03T21:15:37.834Z"
 }
