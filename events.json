@@ -83,7 +83,14 @@
       "allDay": false,
       "start": "2026-12-10T09:30:00.000Z",
       "end": "2026-12-10T10:50:00.000Z"
+    },
+    {
+      "summary": "Media Aesthetics: Image, Text, Sound I: Seminar",
+      "location": "Campus North Res Commons 158 - 158",
+      "allDay": false,
+      "start": "2026-12-10T14:00:00.000Z",
+      "end": "2026-12-10T15:20:00.000Z"
     }
   ],
-  "updatedAt": "2026-12-04T12:52:47.515Z"
+  "updatedAt": "2026-12-04T14:09:48.741Z"
 }
