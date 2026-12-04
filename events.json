@@ -1,13 +1,6 @@
 {
   "events": [
     {
-      "summary": "launch party",
-      "location": null,
-      "allDay": false,
-      "start": "2026-12-04T22:00:00.000Z",
-      "end": "2026-12-04T23:00:00.000Z"
-    },
-    {
       "summary": "BFT final exam",
       "location": "Stuart 104",
       "allDay": false,
@@ -120,5 +113,5 @@
       "end": "2026-12-10T21:30:00.000Z"
     }
   ],
-  "updatedAt": "2026-12-04T22:38:25.588Z"
+  "updatedAt": "2026-12-04T23:38:44.668Z"
 }
