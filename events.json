@@ -90,7 +90,14 @@
       "allDay": false,
       "start": "2026-12-10T14:00:00.000Z",
       "end": "2026-12-10T15:20:00.000Z"
+    },
+    {
+      "summary": "Introduction to World Music: Lecture",
+      "location": "Goodspeed Hall 402 - 402",
+      "allDay": false,
+      "start": "2026-12-10T17:00:00.000Z",
+      "end": "2026-12-10T18:20:00.000Z"
     }
   ],
-  "updatedAt": "2026-12-04T16:29:57.035Z"
+  "updatedAt": "2026-12-04T17:31:09.852Z"
 }
