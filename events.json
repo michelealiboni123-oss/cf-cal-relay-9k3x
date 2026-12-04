@@ -1,13 +1,6 @@
 {
   "events": [
     {
-      "summary": "BFT full report due",
-      "location": null,
-      "allDay": false,
-      "start": "2026-12-03T23:00:00.000Z",
-      "end": "2026-12-03T23:59:00.000Z"
-    },
-    {
       "summary": "launch party",
       "location": null,
       "allDay": false,
@@ -85,5 +78,5 @@
       "end": "2026-12-08T18:20:00.000Z"
     }
   ],
-  "updatedAt": "2026-12-03T23:08:55.433Z"
+  "updatedAt": "2026-12-04T01:22:49.171Z"
 }
