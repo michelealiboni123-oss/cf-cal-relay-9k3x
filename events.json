@@ -1,13 +1,6 @@
 {
   "events": [
     {
-      "summary": "BFT final exam",
-      "location": "Stuart 104",
-      "allDay": false,
-      "start": "2026-12-05T00:00:00.000Z",
-      "end": "2026-12-05T03:00:00.000Z"
-    },
-    {
       "summary": "College Reading Period",
       "location": null,
       "allDay": true,
@@ -113,5 +106,5 @@
       "end": "2026-12-10T21:30:00.000Z"
     }
   ],
-  "updatedAt": "2026-12-05T02:15:49.357Z"
+  "updatedAt": "2026-12-05T03:33:59.277Z"
 }
