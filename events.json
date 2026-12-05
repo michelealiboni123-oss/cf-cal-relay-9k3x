@@ -97,7 +97,21 @@
       "allDay": false,
       "start": "2026-12-10T20:30:00.000Z",
       "end": "2026-12-10T21:30:00.000Z"
+    },
+    {
+      "summary": "Final Exam",
+      "location": null,
+      "allDay": false,
+      "start": "2026-12-11T19:00:00.000Z",
+      "end": "2026-12-11T20:00:00.000Z"
+    },
+    {
+      "summary": "MATH 15100 Final Exam",
+      "location": null,
+      "allDay": false,
+      "start": "2026-12-11T19:00:00.000Z",
+      "end": "2026-12-11T21:00:00.000Z"
     }
   ],
-  "updatedAt": "2026-12-05T18:13:15.789Z"
+  "updatedAt": "2026-12-05T19:13:54.297Z"
 }
