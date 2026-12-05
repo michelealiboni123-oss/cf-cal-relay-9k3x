@@ -8,13 +8,6 @@
       "endDate": "2026-12-07"
     },
     {
-      "summary": "Saturday 10-11 Group (Jacob, Oliver, Ben)",
-      "location": null,
-      "allDay": false,
-      "start": "2026-12-05T16:00:00.000Z",
-      "end": "2026-12-05T17:00:00.000Z"
-    },
-    {
       "summary": "Annual Christmas Party",
       "location": "68 Clarendon Rd\nLondon",
       "allDay": false,
@@ -106,5 +99,5 @@
       "end": "2026-12-10T21:30:00.000Z"
     }
   ],
-  "updatedAt": "2026-12-05T15:39:52.514Z"
+  "updatedAt": "2026-12-05T16:29:27.309Z"
 }
