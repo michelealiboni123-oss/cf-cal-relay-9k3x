@@ -111,7 +111,14 @@
       "allDay": true,
       "startDate": "2026-12-12",
       "endDate": "2026-12-12"
+    },
+    {
+      "summary": "AA 90 ORD → LHR (confrimation code DMXXFI)",
+      "location": "Chicago (ORD) → London (LHR)",
+      "allDay": false,
+      "start": "2026-12-12T02:40:00.000Z",
+      "end": "2026-12-12T10:25:00.000Z"
     }
   ],
-  "updatedAt": "2026-12-06T02:33:02.956Z"
+  "updatedAt": "2026-12-06T03:39:38.920Z"
 }
