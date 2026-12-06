@@ -104,7 +104,14 @@
       "allDay": false,
       "start": "2026-12-11T19:00:00.000Z",
       "end": "2026-12-11T21:00:00.000Z"
+    },
+    {
+      "summary": "Autumn Quarter Ends",
+      "location": null,
+      "allDay": true,
+      "startDate": "2026-12-12",
+      "endDate": "2026-12-12"
     }
   ],
-  "updatedAt": "2026-12-05T23:25:40.300Z"
+  "updatedAt": "2026-12-06T00:12:06.884Z"
 }
