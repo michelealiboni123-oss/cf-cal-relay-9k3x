@@ -8,13 +8,6 @@
       "endDate": "2026-12-07"
     },
     {
-      "summary": "First-Year Group Advising - Appointment with Johnny Glennan - MAKE-UP GROUP ADVISING",
-      "location": "(Virtual) - https://uchicago.zoom.us/my/jglennan?pwd=bFdLMFg1YWJOYUN2eWNXMEttaHgvQT09",
-      "allDay": false,
-      "start": "2026-12-07T21:00:00.000Z",
-      "end": "2026-12-07T22:00:00.000Z"
-    },
-    {
       "summary": "College Final Exams",
       "location": null,
       "allDay": true,
@@ -78,5 +71,5 @@
       "end": "2026-12-12T17:00:00.000Z"
     }
   ],
-  "updatedAt": "2026-12-07T21:51:18.630Z"
+  "updatedAt": "2026-12-07T22:54:48.551Z"
 }
