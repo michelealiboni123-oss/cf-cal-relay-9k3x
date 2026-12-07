@@ -29,46 +29,11 @@
       "endDate": "2026-12-11"
     },
     {
-      "summary": "Calculus I: Lecture",
-      "location": "Ryerson Phys Lab 176 - 176",
+      "summary": "Media final",
+      "location": null,
       "allDay": false,
-      "start": "2026-12-08T09:30:00.000Z",
-      "end": "2026-12-08T10:50:00.000Z"
-    },
-    {
-      "summary": "Media Aesthetics: Image, Text, Sound I: Seminar",
-      "location": "Campus North Res Commons 158 - 158",
-      "allDay": false,
-      "start": "2026-12-08T14:00:00.000Z",
-      "end": "2026-12-08T15:20:00.000Z"
-    },
-    {
-      "summary": "Introduction to World Music: Lecture",
-      "location": "Goodspeed Hall 402 - 402",
-      "allDay": false,
-      "start": "2026-12-08T17:00:00.000Z",
-      "end": "2026-12-08T18:20:00.000Z"
-    },
-    {
-      "summary": "Calculus I: Lecture",
-      "location": "Ryerson Phys Lab 176 - 176",
-      "allDay": false,
-      "start": "2026-12-10T09:30:00.000Z",
-      "end": "2026-12-10T10:50:00.000Z"
-    },
-    {
-      "summary": "Media Aesthetics: Image, Text, Sound I: Seminar",
-      "location": "Campus North Res Commons 158 - 158",
-      "allDay": false,
-      "start": "2026-12-10T14:00:00.000Z",
-      "end": "2026-12-10T15:20:00.000Z"
-    },
-    {
-      "summary": "Introduction to World Music: Lecture",
-      "location": "Goodspeed Hall 402 - 402",
-      "allDay": false,
-      "start": "2026-12-10T17:00:00.000Z",
-      "end": "2026-12-10T18:20:00.000Z"
+      "start": "2026-12-09T19:00:00.000Z",
+      "end": "2026-12-09T21:00:00.000Z"
     },
     {
       "summary": "SimonEllisMaths <> Michele Aliboni",
@@ -92,15 +57,8 @@
       "end": "2026-12-10T21:30:00.000Z"
     },
     {
-      "summary": "Final Exam",
-      "location": null,
-      "allDay": false,
-      "start": "2026-12-11T19:00:00.000Z",
-      "end": "2026-12-11T20:00:00.000Z"
-    },
-    {
       "summary": "MATH 15100 Final Exam",
-      "location": null,
+      "location": "Ryerson 176",
       "allDay": false,
       "start": "2026-12-11T19:00:00.000Z",
       "end": "2026-12-11T21:00:00.000Z"
@@ -127,5 +85,5 @@
       "end": "2026-12-12T17:00:00.000Z"
     }
   ],
-  "updatedAt": "2026-12-07T00:16:27.219Z"
+  "updatedAt": "2026-12-07T01:52:52.813Z"
 }
