@@ -55,7 +55,14 @@
       "allDay": true,
       "startDate": "2026-12-14",
       "endDate": "2026-12-14"
+    },
+    {
+      "summary": "SimonEllisMaths <> Michele Aliboni",
+      "location": null,
+      "allDay": false,
+      "start": "2026-12-14T18:45:00.000Z",
+      "end": "2026-12-14T19:45:00.000Z"
     }
   ],
-  "updatedAt": "2026-12-08T18:34:39.402Z"
+  "updatedAt": "2026-12-08T19:48:08.767Z"
 }
