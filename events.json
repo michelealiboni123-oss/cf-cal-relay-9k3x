@@ -8,13 +8,6 @@
       "endDate": "2026-12-11"
     },
     {
-      "summary": "Media final",
-      "location": null,
-      "allDay": false,
-      "start": "2026-12-08T19:00:00.000Z",
-      "end": "2026-12-08T21:00:00.000Z"
-    },
-    {
       "summary": "SimonEllisMaths <> Michele Aliboni",
       "location": null,
       "allDay": false,
@@ -64,5 +57,5 @@
       "end": "2026-12-14T19:45:00.000Z"
     }
   ],
-  "updatedAt": "2026-12-08T20:47:53.122Z"
+  "updatedAt": "2026-12-08T21:49:36.867Z"
 }
