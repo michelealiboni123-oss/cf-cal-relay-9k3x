@@ -1,13 +1,6 @@
 {
   "events": [
     {
-      "summary": "College Reading Period",
-      "location": null,
-      "allDay": true,
-      "startDate": "2026-12-05",
-      "endDate": "2026-12-07"
-    },
-    {
       "summary": "College Final Exams",
       "location": null,
       "allDay": true,
@@ -69,7 +62,14 @@
       "allDay": false,
       "start": "2026-12-12T16:00:00.000Z",
       "end": "2026-12-12T17:00:00.000Z"
+    },
+    {
+      "summary": "Winter 2027 Add/Drop/Consent Opens",
+      "location": null,
+      "allDay": true,
+      "startDate": "2026-12-14",
+      "endDate": "2026-12-14"
     }
   ],
-  "updatedAt": "2026-12-07T23:51:13.751Z"
+  "updatedAt": "2026-12-08T00:56:54.656Z"
 }
