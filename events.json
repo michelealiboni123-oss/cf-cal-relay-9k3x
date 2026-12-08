@@ -11,8 +11,8 @@
       "summary": "Media final",
       "location": null,
       "allDay": false,
-      "start": "2026-12-09T19:00:00.000Z",
-      "end": "2026-12-09T21:00:00.000Z"
+      "start": "2026-12-08T19:00:00.000Z",
+      "end": "2026-12-08T21:00:00.000Z"
     },
     {
       "summary": "SimonEllisMaths <> Michele Aliboni",
@@ -50,20 +50,6 @@
       "endDate": "2026-12-12"
     },
     {
-      "summary": "AA 90 ORD → LHR (confrimation code DMXXFI)",
-      "location": "Chicago (ORD) → London (LHR)",
-      "allDay": false,
-      "start": "2026-12-12T02:40:00.000Z",
-      "end": "2026-12-12T10:25:00.000Z"
-    },
-    {
-      "summary": "Saturday 10-11 Group (Jacob, Oliver, Ben)",
-      "location": null,
-      "allDay": false,
-      "start": "2026-12-12T16:00:00.000Z",
-      "end": "2026-12-12T17:00:00.000Z"
-    },
-    {
       "summary": "Winter 2027 Add/Drop/Consent Opens",
       "location": null,
       "allDay": true,
@@ -71,5 +57,5 @@
       "endDate": "2026-12-14"
     }
   ],
-  "updatedAt": "2026-12-08T16:35:00.577Z"
+  "updatedAt": "2026-12-08T17:37:29.386Z"
 }
