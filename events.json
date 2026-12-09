@@ -55,7 +55,14 @@
       "allDay": false,
       "start": "2026-12-14T18:45:00.000Z",
       "end": "2026-12-14T19:45:00.000Z"
+    },
+    {
+      "summary": "Career Advancement Trek (NYC)",
+      "location": "Fairfield Inn & Suites New York Midtown Manhattan/Penn Station, 325 W. 33rd Street, New York, NY 10001",
+      "allDay": true,
+      "startDate": "2026-12-15",
+      "endDate": "2026-12-17"
     }
   ],
-  "updatedAt": "2026-12-08T23:52:34.943Z"
+  "updatedAt": "2026-12-09T01:04:45.080Z"
 }
