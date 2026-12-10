@@ -8,13 +8,6 @@
       "endDate": "2026-12-11"
     },
     {
-      "summary": "SimonEllisMaths <> Michele Aliboni",
-      "location": null,
-      "allDay": false,
-      "start": "2026-12-10T19:00:00.000Z",
-      "end": "2026-12-10T20:00:00.000Z"
-    },
-    {
       "summary": "Dinner at Home",
       "location": "Stefano to serve",
       "allDay": false,
@@ -64,5 +57,5 @@
       "endDate": "2026-12-17"
     }
   ],
-  "updatedAt": "2026-12-10T18:21:50.312Z"
+  "updatedAt": "2026-12-10T19:58:55.672Z"
 }
