@@ -1,13 +1,6 @@
 {
   "events": [
     {
-      "summary": "Autumn Quarter Ends",
-      "location": null,
-      "allDay": true,
-      "startDate": "2026-12-12",
-      "endDate": "2026-12-12"
-    },
-    {
       "summary": "Winter 2027 Add/Drop/Consent Opens",
       "location": null,
       "allDay": true,
@@ -43,5 +36,5 @@
       "end": "2026-12-17T21:30:00.000Z"
     }
   ],
-  "updatedAt": "2026-12-12T22:57:54.822Z"
+  "updatedAt": "2026-12-13T09:56:44.004Z"
 }
