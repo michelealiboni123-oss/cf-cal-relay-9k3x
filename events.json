@@ -8,13 +8,6 @@
       "endDate": "2026-12-14"
     },
     {
-      "summary": "Queen Tennis -",
-      "location": null,
-      "allDay": false,
-      "start": "2026-12-14T08:30:00.000Z",
-      "end": "2026-12-14T09:30:00.000Z"
-    },
-    {
       "summary": "SimonEllisMaths <> Michele Aliboni",
       "location": null,
       "allDay": false,
@@ -50,5 +43,5 @@
       "end": "2026-12-19T21:00:00.000Z"
     }
   ],
-  "updatedAt": "2026-12-14T01:38:51.709Z"
+  "updatedAt": "2026-12-14T16:23:14.953Z"
 }
