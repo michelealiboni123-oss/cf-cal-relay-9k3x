@@ -1,25 +1,18 @@
 {
   "events": [
     {
-      "summary": "Winter 2027 Add/Drop/Consent Opens",
-      "location": null,
-      "allDay": true,
-      "startDate": "2026-12-14",
-      "endDate": "2026-12-14"
-    },
-    {
-      "summary": "SimonEllisMaths <> Michele Aliboni",
-      "location": null,
-      "allDay": false,
-      "start": "2026-12-14T18:45:00.000Z",
-      "end": "2026-12-14T19:45:00.000Z"
-    },
-    {
       "summary": "Career Advancement Trek (NYC)",
       "location": "Fairfield Inn & Suites New York Midtown Manhattan/Penn Station, 325 W. 33rd Street, New York, NY 10001",
       "allDay": true,
       "startDate": "2026-12-15",
       "endDate": "2026-12-17"
+    },
+    {
+      "summary": "(#449807) - Plexi Singles",
+      "location": "The Queen's Club Ltd - LT Plexi 01",
+      "allDay": false,
+      "start": "2026-12-16T09:30:00.000Z",
+      "end": "2026-12-16T10:30:00.000Z"
     },
     {
       "summary": "SimonEllisMaths <> Michele Aliboni",
@@ -43,5 +36,5 @@
       "end": "2026-12-19T21:00:00.000Z"
     }
   ],
-  "updatedAt": "2026-12-14T16:23:14.953Z"
+  "updatedAt": "2026-12-15T12:55:39.558Z"
 }
