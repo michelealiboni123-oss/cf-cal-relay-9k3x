@@ -1,13 +1,6 @@
 {
   "events": [
     {
-      "summary": "West london shooting school with Matteo",
-      "location": null,
-      "allDay": false,
-      "start": "2026-12-18T12:00:00.000Z",
-      "end": "2026-12-18T13:00:00.000Z"
-    },
-    {
       "summary": "Markham Christmas Party",
       "location": "The Builders Arms (Kensington)\n1 Kensington Ct Pl Greater\nLondon",
       "allDay": false,
@@ -22,5 +15,5 @@
       "end": "2026-12-21T19:45:00.000Z"
     }
   ],
-  "updatedAt": "2026-12-18T11:38:59.921Z"
+  "updatedAt": "2026-12-18T16:56:10.907Z"
 }
