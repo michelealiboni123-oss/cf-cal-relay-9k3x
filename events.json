@@ -1,20 +1,6 @@
 {
   "events": [
     {
-      "summary": "Career Advancement Trek (NYC)",
-      "location": "Fairfield Inn & Suites New York Midtown Manhattan/Penn Station, 325 W. 33rd Street, New York, NY 10001",
-      "allDay": true,
-      "startDate": "2026-12-15",
-      "endDate": "2026-12-17"
-    },
-    {
-      "summary": "Arnie Edgehill",
-      "location": null,
-      "allDay": false,
-      "start": "2026-12-18T10:00:00.000Z",
-      "end": "2026-12-18T12:00:00.000Z"
-    },
-    {
       "summary": "West london shooting school with Matteo",
       "location": null,
       "allDay": false,
@@ -36,5 +22,5 @@
       "end": "2026-12-21T19:45:00.000Z"
     }
   ],
-  "updatedAt": "2026-12-17T20:59:42.537Z"
+  "updatedAt": "2026-12-18T00:23:47.248Z"
 }
