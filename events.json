@@ -4,13 +4,6 @@
       "summary": "SimonEllisMaths <> Michele Aliboni",
       "location": null,
       "allDay": false,
-      "start": "2026-12-21T18:45:00.000Z",
-      "end": "2026-12-21T19:45:00.000Z"
-    },
-    {
-      "summary": "SimonEllisMaths <> Michele Aliboni",
-      "location": null,
-      "allDay": false,
       "start": "2026-12-24T19:00:00.000Z",
       "end": "2026-12-24T20:00:00.000Z"
     },
@@ -20,7 +13,14 @@
       "allDay": false,
       "start": "2026-12-24T20:30:00.000Z",
       "end": "2026-12-24T21:30:00.000Z"
+    },
+    {
+      "summary": "Stephen & Margaret Cocktails",
+      "location": "Chalet Ghibli\n86 Rte du Golf\nVal de Bagnes",
+      "allDay": false,
+      "start": "2026-12-27T18:00:00.000Z",
+      "end": "2026-12-27T20:00:00.000Z"
     }
   ],
-  "updatedAt": "2026-12-21T15:19:05.687Z"
+  "updatedAt": "2026-12-21T22:41:50.161Z"
 }
