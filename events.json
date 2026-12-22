@@ -27,7 +27,21 @@
       "allDay": false,
       "start": "2026-12-28T11:00:00.000Z",
       "end": "2026-12-28T12:30:00.000Z"
+    },
+    {
+      "summary": "SimonEllisMaths <> Michele Aliboni",
+      "location": null,
+      "allDay": false,
+      "start": "2026-12-28T18:45:00.000Z",
+      "end": "2026-12-28T19:45:00.000Z"
+    },
+    {
+      "summary": "Fer a Cheval x 6 @20.30pm",
+      "location": null,
+      "allDay": false,
+      "start": "2026-12-28T20:30:00.000Z",
+      "end": "2026-12-28T22:45:00.000Z"
     }
   ],
-  "updatedAt": "2026-12-22T17:51:32.000Z"
+  "updatedAt": "2026-12-22T22:45:49.948Z"
 }
