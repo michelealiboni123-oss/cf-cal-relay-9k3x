@@ -48,7 +48,14 @@
       "allDay": true,
       "startDate": "2026-12-29",
       "endDate": "2026-12-29"
+    },
+    {
+      "summary": "Réservation chez Le Dahu - Bagnes",
+      "location": null,
+      "allDay": false,
+      "start": "2026-12-29T11:00:00.000Z",
+      "end": "2026-12-29T12:30:00.000Z"
     }
   ],
-  "updatedAt": "2026-12-23T09:58:32.163Z"
+  "updatedAt": "2026-12-23T17:09:45.923Z"
 }
