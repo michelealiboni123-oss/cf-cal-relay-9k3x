@@ -69,7 +69,21 @@
       "allDay": false,
       "start": "2026-12-29T18:00:00.000Z",
       "end": "2026-12-29T20:00:00.000Z"
+    },
+    {
+      "summary": "Réservation chez Le Dahu - Bagnes",
+      "location": null,
+      "allDay": false,
+      "start": "2026-12-30T11:00:00.000Z",
+      "end": "2026-12-30T12:30:00.000Z"
+    },
+    {
+      "summary": "Carrefour x6",
+      "location": null,
+      "allDay": false,
+      "start": "2026-12-30T11:00:00.000Z",
+      "end": "2026-12-30T13:00:00.000Z"
     }
   ],
-  "updatedAt": "2026-12-24T09:09:13.837Z"
+  "updatedAt": "2026-12-24T16:29:44.359Z"
 }
