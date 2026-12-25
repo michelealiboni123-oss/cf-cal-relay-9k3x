@@ -104,7 +104,21 @@
       "allDay": false,
       "start": "2026-12-31T11:00:00.000Z",
       "end": "2026-12-31T12:30:00.000Z"
+    },
+    {
+      "summary": "SimonEllisMaths <> Michele Aliboni",
+      "location": null,
+      "allDay": false,
+      "start": "2026-12-31T19:00:00.000Z",
+      "end": "2026-12-31T20:00:00.000Z"
+    },
+    {
+      "summary": "SimonEllisMaths <> Michele Aliboni",
+      "location": null,
+      "allDay": false,
+      "start": "2026-12-31T20:30:00.000Z",
+      "end": "2026-12-31T21:30:00.000Z"
     }
   ],
-  "updatedAt": "2026-12-25T15:43:37.333Z"
+  "updatedAt": "2026-12-25T20:55:19.300Z"
 }
