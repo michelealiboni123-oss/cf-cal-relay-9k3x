@@ -83,7 +83,21 @@
       "allDay": false,
       "start": "2026-12-30T20:30:00.000Z",
       "end": "2026-12-30T22:30:00.000Z"
+    },
+    {
+      "summary": "Farm club evening",
+      "location": null,
+      "allDay": false,
+      "start": "2026-12-30T22:00:00.000Z",
+      "end": "2026-12-30T23:55:00.000Z"
+    },
+    {
+      "summary": "Guy Robert only",
+      "location": null,
+      "allDay": true,
+      "startDate": "2026-12-31",
+      "endDate": "2026-12-31"
     }
   ],
-  "updatedAt": "2026-12-24T21:26:17.860Z"
+  "updatedAt": "2026-12-25T01:35:33.799Z"
 }
