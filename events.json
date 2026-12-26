@@ -132,7 +132,21 @@
       "allDay": true,
       "startDate": "2027-01-01",
       "endDate": "2027-01-01"
+    },
+    {
+      "summary": "Réservation chez Le Dahu - Bagnes",
+      "location": null,
+      "allDay": false,
+      "start": "2027-01-01T11:00:00.000Z",
+      "end": "2027-01-01T12:30:00.000Z"
+    },
+    {
+      "summary": "Réservation chez CHEZ DANY - Bagnes",
+      "location": null,
+      "allDay": false,
+      "start": "2027-01-01T13:00:00.000Z",
+      "end": "2027-01-01T15:00:00.000Z"
     }
   ],
-  "updatedAt": "2026-12-26T07:00:37.812Z"
+  "updatedAt": "2026-12-26T14:10:40.678Z"
 }
