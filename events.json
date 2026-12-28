@@ -1,20 +1,6 @@
 {
   "events": [
     {
-      "summary": "SimonEllisMaths <> Michele Aliboni",
-      "location": null,
-      "allDay": false,
-      "start": "2026-12-28T18:45:00.000Z",
-      "end": "2026-12-28T19:45:00.000Z"
-    },
-    {
-      "summary": "Fer a Cheval x 6 @20.30pm",
-      "location": null,
-      "allDay": false,
-      "start": "2026-12-28T20:30:00.000Z",
-      "end": "2026-12-28T22:45:00.000Z"
-    },
-    {
       "summary": "Guy Robert only",
       "location": null,
       "allDay": true,
@@ -29,18 +15,18 @@
       "end": "2026-12-29T12:30:00.000Z"
     },
     {
-      "summary": "Réservation chez Taratata Verbier - Verbier @7pm",
+      "summary": "Vereker Drinks Party 6pm to 8pm",
       "location": null,
       "allDay": false,
       "start": "2026-12-29T18:00:00.000Z",
       "end": "2026-12-29T20:00:00.000Z"
     },
     {
-      "summary": "Vereker Drinks Party 6pm to 8pm",
-      "location": null,
+      "summary": "Sledging at La Marmotte ",
+      "location": "La Marmotte\nLes Planards 6, 1936 Verbier, Switzerland",
       "allDay": false,
-      "start": "2026-12-29T18:00:00.000Z",
-      "end": "2026-12-29T20:00:00.000Z"
+      "start": "2026-12-29T19:30:00.000Z",
+      "end": "2026-12-29T20:30:00.000Z"
     },
     {
       "summary": "Réservation chez Le Dahu - Bagnes",
@@ -148,5 +134,5 @@
       "end": "2027-01-02T20:55:00.000Z"
     }
   ],
-  "updatedAt": "2026-12-28T13:57:27.127Z"
+  "updatedAt": "2026-12-28T23:42:27.701Z"
 }
