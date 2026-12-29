@@ -132,7 +132,14 @@
       "allDay": false,
       "start": "2027-01-02T19:00:00.000Z",
       "end": "2027-01-02T20:55:00.000Z"
+    },
+    {
+      "summary": "Winter Quarter Begins",
+      "location": null,
+      "allDay": true,
+      "startDate": "2027-01-04",
+      "endDate": "2027-01-04"
     }
   ],
-  "updatedAt": "2026-12-28T23:42:27.701Z"
+  "updatedAt": "2026-12-29T04:58:39.059Z"
 }
