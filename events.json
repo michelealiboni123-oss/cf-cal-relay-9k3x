@@ -8,13 +8,6 @@
       "endDate": "2026-12-29"
     },
     {
-      "summary": "Réservation chez Le Dahu - Bagnes",
-      "location": null,
-      "allDay": false,
-      "start": "2026-12-29T11:00:00.000Z",
-      "end": "2026-12-29T12:30:00.000Z"
-    },
-    {
       "summary": "Vereker Drinks Party 6pm to 8pm",
       "location": null,
       "allDay": false,
@@ -141,5 +134,5 @@
       "endDate": "2027-01-04"
     }
   ],
-  "updatedAt": "2026-12-29T04:58:39.059Z"
+  "updatedAt": "2026-12-29T13:26:01.810Z"
 }
