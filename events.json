@@ -1,20 +1,6 @@
 {
   "events": [
     {
-      "summary": "Réservation chez Le Dahu - Bagnes",
-      "location": null,
-      "allDay": false,
-      "start": "2026-12-30T11:00:00.000Z",
-      "end": "2026-12-30T12:30:00.000Z"
-    },
-    {
-      "summary": "Carrefour x6",
-      "location": null,
-      "allDay": false,
-      "start": "2026-12-30T11:00:00.000Z",
-      "end": "2026-12-30T13:00:00.000Z"
-    },
-    {
       "summary": "Drinks party at Hester",
       "location": null,
       "allDay": false,
@@ -125,7 +111,28 @@
       "allDay": false,
       "start": "2027-01-04T18:45:00.000Z",
       "end": "2027-01-04T19:45:00.000Z"
+    },
+    {
+      "summary": "Calculus II: Lecture",
+      "location": "Ryerson Phys Lab 358 - 358",
+      "allDay": false,
+      "start": "2027-01-05T09:30:00.000Z",
+      "end": "2027-01-05T10:50:00.000Z"
+    },
+    {
+      "summary": "Inquiry, Conversation, Argument: Seminar",
+      "location": "Social Sciences Rsch Bldg 105 - 105",
+      "allDay": false,
+      "start": "2027-01-05T11:00:00.000Z",
+      "end": "2027-01-05T12:20:00.000Z"
+    },
+    {
+      "summary": "Media Aesthetics: Image, Text, Sound II: Seminar",
+      "location": "Social Sciences Rsch Bldg 106 - 106",
+      "allDay": false,
+      "start": "2027-01-05T14:00:00.000Z",
+      "end": "2027-01-05T15:20:00.000Z"
     }
   ],
-  "updatedAt": "2026-12-30T08:59:44.494Z"
+  "updatedAt": "2026-12-30T19:28:06.400Z"
 }
