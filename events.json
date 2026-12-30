@@ -1,13 +1,6 @@
 {
   "events": [
     {
-      "summary": "Guy Robert only",
-      "location": null,
-      "allDay": true,
-      "startDate": "2026-12-29",
-      "endDate": "2026-12-29"
-    },
-    {
       "summary": "Réservation chez Le Dahu - Bagnes",
       "location": null,
       "allDay": false,
@@ -134,5 +127,5 @@
       "end": "2027-01-04T19:45:00.000Z"
     }
   ],
-  "updatedAt": "2026-12-29T20:55:25.214Z"
+  "updatedAt": "2026-12-30T01:46:27.521Z"
 }
