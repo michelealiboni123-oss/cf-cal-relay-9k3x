@@ -1,20 +1,6 @@
 {
   "events": [
     {
-      "summary": "Drinks party at Hester",
-      "location": null,
-      "allDay": false,
-      "start": "2026-12-30T19:00:00.000Z",
-      "end": "2026-12-30T22:00:00.000Z"
-    },
-    {
-      "summary": "Intenso restaurant x6 @8.30pm",
-      "location": null,
-      "allDay": false,
-      "start": "2026-12-30T20:30:00.000Z",
-      "end": "2026-12-30T22:30:00.000Z"
-    },
-    {
       "summary": "Farm club evening",
       "location": null,
       "allDay": false,
@@ -134,5 +120,5 @@
       "end": "2027-01-05T15:20:00.000Z"
     }
   ],
-  "updatedAt": "2026-12-30T19:28:06.400Z"
+  "updatedAt": "2026-12-30T22:40:55.237Z"
 }
