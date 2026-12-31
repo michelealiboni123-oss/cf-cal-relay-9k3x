@@ -8,13 +8,6 @@
       "endDate": "2026-12-31"
     },
     {
-      "summary": "Réservation chez Le Dahu - Bagnes",
-      "location": null,
-      "allDay": false,
-      "start": "2026-12-31T11:00:00.000Z",
-      "end": "2026-12-31T12:30:00.000Z"
-    },
-    {
       "summary": "SimonEllisMaths <> Michele Aliboni",
       "location": null,
       "allDay": false,
@@ -118,7 +111,14 @@
       "allDay": false,
       "start": "2027-01-06T09:30:00.000Z",
       "end": "2027-01-06T12:20:00.000Z"
+    },
+    {
+      "summary": "bookings open for online parent evening",
+      "location": null,
+      "allDay": false,
+      "start": "2027-01-06T17:00:00.000Z",
+      "end": "2027-01-06T18:00:00.000Z"
     }
   ],
-  "updatedAt": "2026-12-31T10:54:29.085Z"
+  "updatedAt": "2026-12-31T18:25:26.393Z"
 }
