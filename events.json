@@ -1,13 +1,6 @@
 {
   "events": [
     {
-      "summary": "Farm club evening",
-      "location": null,
-      "allDay": false,
-      "start": "2026-12-30T22:00:00.000Z",
-      "end": "2026-12-30T23:55:00.000Z"
-    },
-    {
       "summary": "Guy Robert only",
       "location": null,
       "allDay": true,
@@ -120,5 +113,5 @@
       "end": "2027-01-05T15:20:00.000Z"
     }
   ],
-  "updatedAt": "2026-12-30T22:40:55.237Z"
+  "updatedAt": "2026-12-31T03:06:21.835Z"
 }
