@@ -111,7 +111,14 @@
       "allDay": false,
       "start": "2027-01-05T14:00:00.000Z",
       "end": "2027-01-05T15:20:00.000Z"
+    },
+    {
+      "summary": "Visual Language: On Images: Studio",
+      "location": "Logan Center 401 - 401",
+      "allDay": false,
+      "start": "2027-01-06T09:30:00.000Z",
+      "end": "2027-01-06T12:20:00.000Z"
     }
   ],
-  "updatedAt": "2026-12-31T03:06:21.835Z"
+  "updatedAt": "2026-12-31T10:54:29.085Z"
 }
