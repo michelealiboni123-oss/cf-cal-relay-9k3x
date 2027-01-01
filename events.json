@@ -4,20 +4,6 @@
       "summary": "Guy Robert only",
       "location": null,
       "allDay": true,
-      "startDate": "2026-12-31",
-      "endDate": "2026-12-31"
-    },
-    {
-      "summary": "Glitterbox NYE 2026 Verbier",
-      "location": "Verbier",
-      "allDay": false,
-      "start": "2026-12-31T23:00:00.000Z",
-      "end": "2027-01-01T04:30:00.000Z"
-    },
-    {
-      "summary": "Guy Robert only",
-      "location": null,
-      "allDay": true,
       "startDate": "2027-01-01",
       "endDate": "2027-01-01"
     },
@@ -106,5 +92,5 @@
       "end": "2027-01-06T18:00:00.000Z"
     }
   ],
-  "updatedAt": "2026-12-31T23:49:16.749Z"
+  "updatedAt": "2027-01-01T05:34:06.297Z"
 }
