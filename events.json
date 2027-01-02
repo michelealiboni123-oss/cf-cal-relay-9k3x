@@ -1,18 +1,11 @@
 {
   "events": [
     {
-      "summary": "Réservation chez Le Dahu - Bagnes",
-      "location": null,
-      "allDay": false,
-      "start": "2027-01-02T11:00:00.000Z",
-      "end": "2027-01-02T12:30:00.000Z"
-    },
-    {
       "summary": "Drink with Stephane",
       "location": null,
       "allDay": false,
-      "start": "2027-01-02T16:30:00.000Z",
-      "end": "2027-01-02T17:30:00.000Z"
+      "start": "2027-01-02T16:00:00.000Z",
+      "end": "2027-01-02T17:00:00.000Z"
     },
     {
       "summary": "Au vieux verbier x 6 @1900",
@@ -106,5 +99,5 @@
       "end": "2027-01-07T21:30:00.000Z"
     }
   ],
-  "updatedAt": "2027-01-02T08:59:42.844Z"
+  "updatedAt": "2027-01-02T16:08:05.268Z"
 }
